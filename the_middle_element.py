@@ -2,7 +2,7 @@ import sys
 
 
 def main(numbers):
-    """Сортирует номера и выводит 2 число из отсортированного списка."""
+    """Сортирует числа и выводит 2 число из отсортированного списка."""
     sorted_numbers = sorted(numbers)
     return sorted_numbers[1]
 
